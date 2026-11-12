@@ -2,6 +2,8 @@ module kitafino-cli
 
 go 1.27.3
 
+toolchain go1.27.4
+
 require (
 	github.com/PuerkitoBio/goquery v1.13.0
 	github.com/modelcontextprotocol/go-sdk v1.8.0
